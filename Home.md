@@ -13,7 +13,7 @@ Wiki Home
 ├── 🎓 Tutorials
 │   ├── Building a Chatbot ✅
 │   ├── Adding RAG ✅
-│   └── YOLO Detection
+│   └── YOLO Detection ✅
 ├── 🧠 Providers
 │   ├── Ollama Complete Guide ✅
 │   ├── OpenAI Best Practices
