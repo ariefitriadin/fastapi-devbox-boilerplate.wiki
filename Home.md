@@ -2,6 +2,38 @@
 
 Welcome to the comprehensive guide for building AI applications with FastAPI!
 
+## 📚 Wiki Navigation
+
+```
+Wiki Home
+├── 📖 Getting Started
+│   ├── Home
+│   ├── Installation Guide ✅
+│   └── Quick Start Tutorial ✅
+├── 🎓 Tutorials
+│   ├── Building a Chatbot ✅
+│   ├── Adding RAG
+│   └── YOLO Detection
+├── 🧠 Providers
+│   ├── Ollama Complete Guide ✅
+│   ├── OpenAI Best Practices
+│   ├── Anthropic Claude Guide
+│   └── Provider Comparison ✅
+├── 🚢 Deployment
+│   ├── Docker Production Setup
+│   ├── AWS Deployment
+│   ├── GCP Deployment
+│   └── Azure Deployment
+└── 🔧 Advanced
+    ├── Custom Providers
+    ├── Prompt Engineering
+    └── Cost Optimization
+```
+
+**✅ = Page created** | **Pages in progress...**
+
+---
+
 ## 🚀 Quick Links
 
 ### Getting Started
