@@ -25,7 +25,7 @@ Wiki Home
 │   ├── GCP Deployment
 │   └── Azure Deployment
 └── 🔧 Advanced
-    ├── Custom Providers
+    ├── Custom Providers ✅
     ├── Prompt Engineering
     └── Cost Optimization
 ```
