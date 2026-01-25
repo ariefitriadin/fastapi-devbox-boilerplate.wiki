@@ -12,7 +12,7 @@ Wiki Home
 │   └── Quick Start Tutorial ✅
 ├── 🎓 Tutorials
 │   ├── Building a Chatbot ✅
-│   ├── Adding RAG
+│   ├── Adding RAG ✅
 │   └── YOLO Detection
 ├── 🧠 Providers
 │   ├── Ollama Complete Guide ✅
