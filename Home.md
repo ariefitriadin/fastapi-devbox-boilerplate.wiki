@@ -70,3 +70,23 @@ llm = factory.create_llm_client(provider=LLMProvider.OLLAMA)
 response = await llm.generate("Explain quantum computing")
 print(response.content)
 print(f"Cost: ${response.usage.cost_usd:.4f}")  # $0.00!
+```
+
+## REST API Call
+
+```sh
+curl -X POST "http://localhost:8000/api/v1/ai/generate" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "prompt": "Explain FastAPI in simple terms",
+    "temperature": 0.7,
+    "max_tokens": 200
+  }'
+```
+
+## ❓ Need Help?
+
+- 🐛 **Found a bug?** [Open an issue](../../issues)
+- 💬 **Have questions?** Check the [[FAQ]] or [[Troubleshooting]] pages
+- 💡 **Want a feature?** [[Request it here]]
+
