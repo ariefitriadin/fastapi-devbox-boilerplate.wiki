@@ -20,7 +20,7 @@ Wiki Home
 │   ├── Anthropic Claude Guide
 │   └── Provider Comparison ✅
 ├── 🚢 Deployment
-│   ├── Docker Production Setup
+│   ├── Docker Production Setup ✅
 │   ├── AWS Deployment
 │   ├── GCP Deployment
 │   └── Azure Deployment
