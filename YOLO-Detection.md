@@ -1425,7 +1425,7 @@ You've built a complete YOLO object detection system with:
 
 ## 🎓 Next Steps
 
-1. **Add Video Processing** - Detect objects in videos
+1. **[[YOLO Video Processing]]** - Detect and track objects in videos ✨
 2. **Custom Training** - Train on your own dataset
 3. **Real-time Streaming** - Process webcam feed
 4. **Mobile Deployment** - Export to ONNX/TFLite
@@ -1436,6 +1436,7 @@ You've built a complete YOLO object detection system with:
 
 ## 📖 Related Guides
 
+- **[[YOLO Video Processing]]** - Process videos with object detection ✨
 - [[Building a Chatbot]] - Add chat to vision system
 - [[Adding RAG]] - Give context to detections
 - [[Quick Start Tutorial]] - YOLO basics

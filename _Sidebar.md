@@ -7,6 +7,7 @@
 - [[Building a Chatbot]]
 - [[Adding RAG]]
 - [[YOLO Detection]]
+- [[YOLO Video Processing]] ✨
 
 **🧠 Providers**
 - [[Ollama Complete Guide]]
