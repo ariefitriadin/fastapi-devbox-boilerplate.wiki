@@ -1429,7 +1429,7 @@ You've built a complete YOLO object detection system with:
 2. **[[YOLO Custom Training]]** - Train YOLO on your own dataset ✨
 3. **Real-time Streaming** - Process webcam feed
 4. **Mobile Deployment** - Export to ONNX/TFLite
-5. **Combine with RAG** - Add AI descriptions to detections
+5. **[[YOLO RAG Integration]]** - Add AI descriptions to detections ✨
 6. **Production Deploy** - See [[Docker Production Setup]]
 
 ---
@@ -1438,6 +1438,7 @@ You've built a complete YOLO object detection system with:
 
 - **[[YOLO Video Processing]]** - Process videos with object detection ✨
 - **[[YOLO Custom Training]]** - Train custom models for your objects ✨
+- **[[YOLO RAG Integration]]** - Combine vision AI with language AI ✨
 - [[Building a Chatbot]] - Add chat to vision system
 - [[Adding RAG]] - Give context to detections
 - [[Quick Start Tutorial]] - YOLO basics

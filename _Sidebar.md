@@ -9,6 +9,7 @@
 - [[YOLO Detection]]
 - [[YOLO Video Processing]] ✨
 - [[YOLO Custom Training]] ✨
+- [[YOLO RAG Integration]] ✨
 
 **🧠 Providers**
 - [[Ollama Complete Guide]]
