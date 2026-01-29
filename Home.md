@@ -119,6 +119,5 @@ curl -X POST "http://localhost:8000/api/v1/ai/generate" \
 ## ❓ Need Help?
 
 - 🐛 **Found a bug?** [Open an issue](../../issues)
-- 💬 **Have questions?** Check the [[FAQ]] or [[Troubleshooting]] pages
-- 💡 **Want a feature?** [[Request it here]]
+
 
