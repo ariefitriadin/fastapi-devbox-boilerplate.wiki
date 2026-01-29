@@ -26,8 +26,8 @@ Wiki Home
 │   └── Azure Deployment
 └── 🔧 Advanced
     ├── Custom Providers ✅
-    ├── Prompt Engineering
-    └── Cost Optimization
+    ├── Prompt Engineering ✅
+    └── Cost Optimization ✅
 ```
 
 **✅ = Page created** | **Pages in progress...**
