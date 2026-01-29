@@ -28,6 +28,4 @@
 - [[Prompt Engineering]]
 - [[Cost Optimization]]
 
-**❓ Help**
-- [[FAQ]]
-- [[Troubleshooting]]
+
